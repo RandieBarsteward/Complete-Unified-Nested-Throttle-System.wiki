@@ -54,9 +54,9 @@ The rear layer in this build is opaque acrylic, in this case painted white.  Thi
 ![Back Layer](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190122_191321.jpg)
 
 # Building
-Once cut, all that is needed is to thoroughly clear the debris created by the engraving process, if available I would use compressed air followed by a soft brush.  The engraving created a lot more debris than I initially thought it would but it down not stuck and is easily cleared away.
+Once cut, all that is needed is to thoroughly clear the debris created by the engraving process, if available I would use compressed air followed by a soft brush.  The engraving created a lot more debris than I initially thought it would but it did not stick and was easily cleared away.
 
-Switch and button choice is all a personal decision, one thing I did experiment with was the variety of switch guards and backing plates that often come with switches and buttons.  This is all personal choice again, I have found myself alternating between very minimal clean panels and ones with lots of additional backing plates, it really just depends on the look you are going for.
+Switch and button choice is all a personal decision, one thing I did experiment with was the variety of switch guards and backing plates that often come with switches and buttons.  This is all personal choice again and I have found myself alternating between very minimal clean panels and ones with lots of additional backing plates, it really just depends on the look you are going for.
 
 ![Button Guards](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_170908x.jpg)
  
@@ -71,3 +71,9 @@ This build sandwiches the paint layers between the Acrylic, as such they are not
 All that is left is to do the final fitting into the HOTAS Mounts and test the back-lighting.
 
 ![Full System](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_203030.jpg)
+
+# Next Steps 
+
+Now the panels are complete and the switches are fitted it is time to get them to register as inputs in Windows.  I currently use a Leo Bodnar [BU0836X 12-Bit Joystick Board](http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=94&products_id=180&zenid=518974a3aaaf0042db97b84333519c84) which is as simple as plugging in the card via USB and connecting the switches using thin 24AWG to 20AWG wire.
+
+This guide will be updated shortly with both a short guide on the Leo Bodnar, although I intend to remove this board and move to use an Arduino which is cheaper and will feed into the upcoming back-lighting solution (which will also be added to this guide).

@@ -38,3 +38,26 @@ on the right.  Reverse engraving creates a gloss look and has the advantage of p
 # Design
 I used Inkscape to design my build, this is free software and as far as I know, compatible with all laser cutting services.  
 I used [Laser Lab](https://www.laserlab.co.uk/) to do this cutting, my advice is to call whatever local service you can find.  The design I used can be found [HERE](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/ButtonBox1.svg)
+
+# Test Cut
+I would advise you do a test cut for your button holes, with your measured hole sizes and some slight variants as it can be difficult to measure precisely.
+
+![Test Cut Panel](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_194239.jpg)
+
+# Cutting Top Layer
+The top most visible (in this case black) layer is reversed cut, what this means is the Inkscape image is flipped inside the cutting software.  The laser cutter I used had a setting specifically for 3mm Acrylic and this both cut the acrylic and engraved without burning the paint.
+
+![Cutting](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190110_101530.jpg) 
+
+# Back Dispersion layer
+The rear layer in this build is opaque acrylic, in this case painted white.  This layer is cut and engraved normally (NOT reversed) using the same settings.
+![Back Layer](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190122_191321.jpg)
+
+# Building
+Once cut, all that is needed is to thoroughly clear the debris created by the engraving process, if available I would use compressed air followed by a soft brush.  The engraving created a lot more debris than I initially thought it would but it down not stuck and is easily cleared away.
+
+Switch and button choice is all a personal decision, one thing I did experiment with was the variety of switch guards and backing plates that often come with switches and buttons.  This is all personal choice again, I have found myself alternating between very minimal clean panels and ones with lots of additional backing plates, it really just depends on the look you are going for.
+
+![Switch additions](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_170908.jpg)
+ 
+This build sandwiches the paint layers between the Acrylic, as such they are not held together with any glue, and it is the switches and buttons themselves which hold them together.  My panels are rigidly held together but your mileage may vary.

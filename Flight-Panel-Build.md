@@ -58,7 +58,7 @@ Once cut, all that is needed is to thoroughly clear the debris created by the en
 
 Switch and button choice is all a personal decision, one thing I did experiment with was the variety of switch guards and backing plates that often come with switches and buttons.  This is all personal choice again, I have found myself alternating between very minimal clean panels and ones with lots of additional backing plates, it really just depends on the look you are going for.
 
-![Switch additions](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_170908x.jpg)
+![Button Guards](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_170908x.jpg)
  
 This build sandwiches the paint layers between the Acrylic, as such they are not held together with any glue, and it is the switches and buttons themselves which hold them together.  My panels are rigidly held together but your mileage may vary.
 

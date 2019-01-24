@@ -72,6 +72,8 @@ All that is left is to do the final fitting into the HOTAS Mounts and test the b
 
 ![Full System](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_203030.jpg)
 
+![Complete Cockpit Setup](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_212008.jpg)
+
 # Next Steps 
 
 Now the panels are complete and the switches are fitted it is time to get them to register as inputs in Windows.  I currently use a Leo Bodnar [BU0836X 12-Bit Joystick Board](http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=94&products_id=180&zenid=518974a3aaaf0042db97b84333519c84) which is as simple as plugging in the card via USB and connecting the switches using thin 24AWG to 20AWG wire.

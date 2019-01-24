@@ -8,8 +8,6 @@ This flight panel build is intended to be as simple as possible and requires lit
 
 The end result is intended to produce back-lit flight panels. This design is two tone with a black layer over a white layer, this is entirely an aesthetic choice and black on black would simply require the use of black paint instead of white over the opaque dispersion layer.
 
-
-
 # Materials
 
 * Transparent 3mm Acrylic Sheet
@@ -27,4 +25,13 @@ It is a good idea to have a couple of smaller acrylic sections prepared along wi
 
 ![Acrylic Sanding](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20181230_215151.jpg?raw=true)
 
-Once sanded, clean and dry the acrylic surface in preparation for painting.  
+Once sanded, clean and dry the acrylic surface in preparation for painting.  Your first major decision is colour scheme, this build uses a black layer on white, but black on black or any other colour combination is up to you.  The spray painting is self explanatory, simply follow the instructions on the can.  It is best to do multiple thin layers than to overdo it and end up with bubbles and smears.  One of the advantages of this build type is the painted layer is viewed through the transparent acrylic, so if you don't have much experience with spray paint it can still be quite forgiving.
+
+
+# Reverse Cutting or Direct Cutting
+
+Your second major decision is if you reverse engrave or not. The image below shows Reverse engraving on the left and Direct 
+on the right.  Reverse engraving creates a gloss look and has the advantage of protecting the paint from accidental bangs and scratches.  
+
+![Reverse or Direct Cutting](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190110_171039.jpg)
+

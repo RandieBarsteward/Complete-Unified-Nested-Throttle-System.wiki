@@ -58,6 +58,16 @@ Once cut, all that is needed is to thoroughly clear the debris created by the en
 
 Switch and button choice is all a personal decision, one thing I did experiment with was the variety of switch guards and backing plates that often come with switches and buttons.  This is all personal choice again, I have found myself alternating between very minimal clean panels and ones with lots of additional backing plates, it really just depends on the look you are going for.
 
-![Switch additions](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_170908.jpg)
+![Switch additions](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_170908x.jpg)
  
 This build sandwiches the paint layers between the Acrylic, as such they are not held together with any glue, and it is the switches and buttons themselves which hold them together.  My panels are rigidly held together but your mileage may vary.
+
+![Throttle Panel](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190122_223528.jpg)
+
+![Joystick Panel](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_202344.jpg)
+
+# Final Fitting
+
+All that is left is to do the final fitting into the HOTAS Mounts and test the back-lighting.
+
+![Full System](https://github.com/RandieBarsteward/Complete-Unified-Nested-Throttle-System/blob/master/Flight%20Panel/IMG_20190124_203030.jpg)

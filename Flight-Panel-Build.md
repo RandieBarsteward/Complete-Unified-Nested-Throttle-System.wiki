@@ -77,3 +77,7 @@ All that is left is to do the final fitting into the HOTAS Mounts and test the b
 Now the panels are complete and the switches are fitted it is time to get them to register as inputs in Windows.  I currently use a Leo Bodnar [BU0836X 12-Bit Joystick Board](http://www.leobodnar.com/shop/index.php?main_page=product_info&cPath=94&products_id=180&zenid=518974a3aaaf0042db97b84333519c84) which is as simple as plugging in the card via USB and connecting the switches using thin 24AWG to 20AWG wire.
 
 This guide will be updated shortly with both a short guide on the Leo Bodnar, although I intend to remove this board and move to use an Arduino which is cheaper and will feed into the upcoming back-lighting solution (which will also be added to this guide).
+
+Questions or comments are welcome here or on [this Reddit Post.](https://www.reddit.com/r/starcitizen/comments/ajgzco/control_panel_button_box_build_guide/)
+
+I hope this helps or inspires people for their own builds.
